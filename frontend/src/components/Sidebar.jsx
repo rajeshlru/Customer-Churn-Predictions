@@ -148,7 +148,7 @@ export default function Sidebar({ activePage, setActivePage, historyCount }) {
     <>
       <div className="md:hidden fixed top-0 inset-x-0 z-40 h-14 bg-white border-b border-slate-200 px-4 flex items-center justify-between">
         <div className="flex items-center gap-2.5">
-          <div className="w-8 h-8 rounded-lg bg-green-500 text-white font-bold text-xs flex items-center justify-center">
+          <div className="w-8 h-8 rounded-lg bg-green-400 text-white font-bold text-xs flex items-center justify-center">
             CCP
           </div>
           <div>
