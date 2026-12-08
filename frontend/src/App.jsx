@@ -7,9 +7,7 @@ import HistoryPage from "./pages/HistoryPage";
 import AnalyticsPage from "./pages/AnalyticsPage";
 import HowItWorksPage from "./pages/HowItWorksPage";
 
-const API_BASE = (
-  import.meta.env.VITE_API_BASE || "http://127.0.0.1:8000"
-).replace(/\/+$/, "");
+const API_BASE = import.meta.env.VITE_API_BASE.replace(/\/+$/, "");
 const GLOBAL_HISTORY_KEY =
   import.meta.env.VITE_GLOBAL_HISTORY_KEY || "churniq_global_history_v1";
 const GLOBAL_LATEST_KEY =
